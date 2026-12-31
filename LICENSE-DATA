@@ -1,0 +1,23 @@
+Data License: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+
+Copyright (c) 2025 the authors of Pannunzio S, Mastrantoni L, Maliziola N, et al.,
+The Breast 2026:104715. https://doi.org/10.1016/j.breast.2026.104715
+
+The following files in this repository are NOT covered by the MIT License in
+`LICENSE`. They are licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0):
+
+  - Datasets/                      (all files, including validation_dataset.xlsx,
+                                    Inference_dataset.xlsx and
+                                    Inference_with_predictions.xlsx)
+  - App/shap_background_gbm.pkl    (background sample used for SHAP explanations)
+
+You are free to share and adapt this material for non-commercial purposes,
+provided that you give appropriate credit by citing the publication above,
+indicate if changes were made, and do not use the material for commercial
+purposes.
+
+Full legal code: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+Human-readable summary: https://creativecommons.org/licenses/by-nc/4.0/
+
+For commercial use, please contact: luca.mastrantoni01@icatt.it
