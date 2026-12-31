@@ -132,6 +132,10 @@ If you found this work interesting, you may also like:
 
 ![alt text](https://github.com/LucaMastrantoni/cdk46i-metastatic-bc-ml/blob/main/App/logo.PNG)
 
+## License
+- **Code** (notebooks, `App/` source code, `Models/`, environment files and everything not listed below): [MIT License](LICENSE).
+- **Data** (`Datasets/` and `App/shap_background_gbm.pkl`): [CC BY-NC 4.0](LICENSE-DATA), free for non-commercial use with citation of the original publication.
+
 ## Contact
 Correspondence: *Mastrantoni Luca [luca.mastrantoni01@icatt.it]*
 

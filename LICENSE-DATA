@@ -1,0 +1,10 @@
+Data License: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+
+The following files in this repository are NOT covered by the MIT License in
+`LICENSE`. They are licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0):
+
+  - Datasets/                      (all files, including validation_dataset.xlsx,
+                                    Inference_dataset.xlsx and
+                                    Inference_with_predictions.xlsx)
+  - App/shap_background_gbm.pkl    (background sample used for SHAP explanations)
